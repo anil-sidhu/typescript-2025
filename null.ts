@@ -5,4 +5,5 @@ if(login){
     userName="Anil sidhu"
 }
 
-console.log(typeof data);
+console.log(typeof data); 
+

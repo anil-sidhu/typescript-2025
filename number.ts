@@ -24,8 +24,8 @@ console.log(item+ +item2Converted);
 // data=40
 // data="anil sidhu"
 
-var data: number | string =30
-data="anil"
+// var data: number | string =30
+// data="anil"
 
 
  
