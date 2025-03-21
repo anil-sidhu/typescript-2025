@@ -14,7 +14,7 @@ function totalPrice(item, price, text) {
 // function simple(data:string| number | boolean){
 //     console.log(data)
 // }
-function simple(data) {
+function simple10(data) {
     console.log(data);
 }
-simple("anil sidhu");
+simple10("anil sidhu");
