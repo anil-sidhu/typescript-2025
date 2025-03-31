@@ -12,7 +12,7 @@ class OrderInfo {
         this.deliveryStatus = "on the way";
     }
     updateName() {
-        this.name = "mobile y";
+        // this.name="mobile y"
     }
 }
 var order1 = new OrderInfo('mobile x', 20000, 'packing');
