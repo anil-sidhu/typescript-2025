@@ -2,10 +2,34 @@ interface CollegeType{
     name:string,
     location:string,
     students:number,
-    branch?:number
+    branch:number
+} 
+
+var CollegeData7:Omit<CollegeType,'students'| 'branch'>={
+    name:'iit delhi',
+    location:'delhi',
+    // students:1000
 }
+type APIStatus="loading" | 'error' | 'pending' | 'success';
 
+var APICall:Exclude<APIStatus,'pending'>='success';
+APICall="loading";
+var APICall2:Extract<APIStatus,'error'| 'success'>;
+APICall2='error';
 
+type RandomType=string| number | undefined | null | string[];
+
+var randomData:NonNullable<RandomType>=20;
+
+type SiteRole = 'Admin' | 'user' | 'guest'
+var siteRoleOption:SiteRole='Admin'
+var RoleName:Record<SiteRole,string>={
+    Admin:'Anil',
+    user:'sidhu',
+    guest:'peter'
+
+}
+// APICall="pending"
 // let CollegeData3:Partial<CollegeType>={
 //     name:'iit delhi',
 //     location:'delhi',
