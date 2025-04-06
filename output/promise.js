@@ -10,16 +10,13 @@ function complexLogic() {
         }, 2000);
     });
 }
-complexLogic().then((data) => {
-    console.log(data);
-});
-// function complexLogic():Promise<string> {
-//   return  new Promise((resolved)=>{
-//         setTimeout(() => {
-//             resolved("result is here")
-//         }, 2000);
-//     })
-// }
-// complexLogic().then((data:string)=>{
-//     console.log(data);
-// })
+async function handlePromise() {
+    try {
+        const result = await complexLogic();
+        console.log(result);
+    }
+    catch (error) {
+        console.error("Error:", error);
+    }
+}
+handlePromise();
