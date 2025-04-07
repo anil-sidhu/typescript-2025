@@ -4,6 +4,12 @@
     email:string
 }
 
+interface  resultType2{
+    name:string,
+    id2:number,
+}
+
+
 function complexLogic():Promise<resultType> {
     return  new Promise((resolved)=>{
           setTimeout(() => {
@@ -16,23 +22,15 @@ function complexLogic():Promise<resultType> {
       })
   }
   
+
+  async function handlePromise() {
+    try {
+      const result = await complexLogic();
+      console.log(result); 
+    } catch (error) {
+      console.error("Error:", error);
+    }
+  }
   
-  complexLogic().then((data:resultType)=>{
-      console.log(data);
-  })
-
+  handlePromise();
   
-
-
-// function complexLogic():Promise<string> {
-//   return  new Promise((resolved)=>{
-//         setTimeout(() => {
-//             resolved("result is here")
-//         }, 2000);
-//     })
-// }
-
-
-// complexLogic().then((data:string)=>{
-//     console.log(data);
-// })
