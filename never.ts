@@ -10,3 +10,4 @@
     throw new Error("output and  data not found");
     
  }
+ simple1()
